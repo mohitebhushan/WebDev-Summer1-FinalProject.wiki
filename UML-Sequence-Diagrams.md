@@ -13,3 +13,7 @@ Every news article that we associate in a system can have a summary which we ref
 ### System to an external REST API
 The news articles in our systems are fetched from an external API. Hence whenever an actor wants to search news, we fetch the concerned data from an external API. Also, when a reader wants to read a source for a summary we fetch the concerned news from an external API and display it on our system.
 ![System to an external REST API](https://github.com/mohitebhushan/WebDev-Summer1-FinalProject/blob/master/UML%20Diagrams/Ssystem-External%20API.png)
+
+### UML Class Diagram
+This is the class diagram representing different relationships beteween user-user, user-domain_object and domain object - domain_object.
+(https://github.com/mohitebhushan/WebDev-Summer1-FinalProject/blob/master/UML%20Diagrams/Project%20UML.pdf)
