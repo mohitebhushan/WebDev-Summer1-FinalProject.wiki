@@ -16,4 +16,4 @@ The news articles in our systems are fetched from an external API. Hence wheneve
 
 ### UML Class Diagram
 This is the class diagram representing different relationships between user-user, user-domain_object and domain object - domain_object.
-https://github.com/mohitebhushan/WebDev-Summer1-FinalProject/blob/master/UML%20Diagrams/Project%20UML.png
+![](https://github.com/mohitebhushan/WebDev-Summer1-FinalProject/blob/master/UML%20Diagrams/Project%20UML.png)
