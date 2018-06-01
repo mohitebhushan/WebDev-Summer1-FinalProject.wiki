@@ -15,5 +15,5 @@ The news articles in our systems are fetched from an external API. Hence wheneve
 ![System to an external REST API](https://github.com/mohitebhushan/WebDev-Summer1-FinalProject/blob/master/UML%20Diagrams/Ssystem-External%20API.png)
 
 ### UML Class Diagram
-This is the class diagram representing different relationships beteween user-user, user-domain_object and domain object - domain_object.
+This is the class diagram representing different relationships between user-user, user-domain_object and domain object - domain_object.
 (https://github.com/mohitebhushan/WebDev-Summer1-FinalProject/blob/master/UML%20Diagrams/Project%20UML.pdf)
